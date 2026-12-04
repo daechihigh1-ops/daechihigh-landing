@@ -25,7 +25,7 @@
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;height:100%}
-body{font-family:var(--sans);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;
+body{word-break:keep-all;overflow-wrap:break-word;font-family:var(--sans);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;
   background:
     radial-gradient(900px 520px at 8% -8%, rgba(224,48,143,.13), transparent 60%),
     radial-gradient(800px 560px at 108% 104%, rgba(60,196,141,.14), transparent 58%),
@@ -159,9 +159,9 @@ var CONFIG = {
  "submitLabel": "제출하기",
  "confirmTitle": "신청 내용을 확인해 주세요",
  "confirmSub": "맞으면 아래 버튼으로 제출합니다.",
- "doneTitle": "상담 문의 주셔서 감사합니다",
+ "doneTitle": "상담 문의 주셔서<br>감사합니다",
  "doneSub": "신청이 접수되었습니다.",
- "doneNote": "확인 후 남겨 주신 희망 시간에 최대한 맞춰 <b>개별 연락<\/b> 드리겠습니다.",
+ "doneNote": "확인 후 남겨 주신 희망 시간에<br>최대한 맞춰 <b>개별 연락</b> 드리겠습니다.",
  "phone": "010-9984-1114",
  "nameKey": "name",
  "mailTo": "daechihigh@naver.com",
@@ -457,7 +457,7 @@ function build(){
     h+='<div class="err" id="err'+(i+1)+'"></div></section>';
   });
   h+='<section class="step" data-step="'+(total+1)+'"><h2>'+esc(CONFIG.confirmTitle||'신청 내용을 확인해 주세요')+'</h2><p class="sub">'+esc(CONFIG.confirmSub||'맞으면 아래 버튼으로 제출합니다.')+'</p><div class="sum" id="sum"></div><div class="err" id="err'+(total+1)+'"></div></section>';
-  h+='<section class="step" data-step="'+(total+2)+'"><div class="done"><div class="tick">'+TICK+'</div><h1>'+esc(CONFIG.doneTitle||'신청이 접수되었습니다')+'</h1><p class="sub" id="donesub">'+(CONFIG.doneSub||'감사합니다.')+'</p>'
+  h+='<section class="step" data-step="'+(total+2)+'"><div class="done"><div class="tick">'+TICK+'</div><h1>'+(CONFIG.doneTitle||'신청이 접수되었습니다')+'</h1><p class="sub" id="donesub">'+(CONFIG.doneSub||'감사합니다.')+'</p>'
     +(CONFIG.doneNote?'<div class="note" style="text-align:left;margin:4px 0 8px">'+CONFIG.doneNote+'</div>':'')
     +(CONFIG.phone?'<a class="cta" href="tel:'+esc(String(CONFIG.phone).replace(/\D/g,''))+'">문의 '+esc(CONFIG.phone)+'</a>':'')
     +'<div class="fine">이 화면은 닫으셔도 됩니다.</div></div></section>';
