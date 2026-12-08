@@ -530,4 +530,8 @@
     <loc>https://www.daechihigh.com/posts/high-english-title-inference.html</loc>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.daechihigh.com/posts/high-english-summary-completion.html</loc>
+    <priority>0.6</priority>
+  </url>
 </urlset>
