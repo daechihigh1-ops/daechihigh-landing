@@ -1,0 +1,38 @@
+# 자동 글쓰기 루틴은 master 에 직접 올릴 수 없어 claude/lucid-shannon-* 가지에 올린다.
+# 그 가지의 변경이 글 게시에 필요한 파일뿐이면 master 로 합쳐 사이트에 공개한다.
+name: publish-routine-posts
+
+on:
+  push:
+    branches: ['claude/lucid-shannon*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-routine-posts
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 글 파일만 바뀌었는지 확인
+        run: |
+          git fetch origin master
+          other=$(git diff --name-only origin/master...HEAD | grep -vE '^(posts/[a-z0-9-]+\.html|index\.html|insights\.html|sitemap\.xml)$' || true)
+          if [ -n "$other" ]; then
+            echo "글 게시와 관계없는 파일이 바뀌어 합치지 않습니다:"
+            echo "$other"
+            exit 1
+          fi
+      - name: master 로 합쳐 올리기
+        run: |
+          git config user.name "daechihigh1-ops"
+          git config user.email "${{ github.repository_owner }}@users.noreply.github.com"
+          git checkout -B master origin/master
+          git merge --no-edit "$GITHUB_SHA"
+          git push origin master
