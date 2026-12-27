@@ -98,6 +98,19 @@ footer a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size
 footer a.off{visibility:hidden}
 #num{flex:1;text-align:center;font-family:var(--serif);font-size:14.5px;color:#f1d596;letter-spacing:2px}
 @media (prefers-reduced-motion:reduce){.shine,.open{animation:none}}
+/* 가독성(2026-12-27): 자간·줄간격 좁게, 단락 사이 넓게, 낱말 중간에서 안 끊기게 */
+body{letter-spacing:-.025em;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
+p,li,blockquote,.lead,h2,h3{text-wrap:pretty}
+p{margin:14px 0}ul{margin:10px 0}li{margin:7px 0}
+.lead{line-height:1.55;letter-spacing:-.03em}
+.hero .sub{line-height:1.65;letter-spacing:0}
+.kicker,.priv{letter-spacing:6px}
+blockquote{line-height:1.65}
+.card{padding-bottom:6px}
+.card h3{font-family:Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;font-weight:800;color:#7a22b8;line-height:1.45;margin:10px 0 12px;padding-bottom:9px;border-bottom:2px solid #eadcf6}
+.pay h3{color:#f1d596;border-bottom:0;margin-bottom:4px}
+table{letter-spacing:-.03em;line-height:1.45}
+th,td{padding:11px 7px;word-break:keep-all;overflow-wrap:normal}
 </style></head>
 <body><main id="book"><section data-t="첫 화면">
 <div class="hero">
@@ -115,8 +128,8 @@ footer a.off{visibility:hidden}
 </div>
 <div class="intro">
 <p class="center">대치하이와 함께 해주셔서<br>진심으로 감사드립니다.</p>
-<p class="center strong">입시의 중심, 성장의 무대에서<br>아이의 가능성을 최대로 실현할 수 있도록<br>대치하이는 정밀한 시스템과<br>촘촘한 관리로 함께 합니다.</p>
-<p class="center">우리 아이가 낯선 환경에 빠르게 적응하고,<br>결국은 결과로 증명되는 학습 여정을<br>완주할 수 있도록 학원의 주요 운영 시스템을<br>안내드립니다.</p>
+<p class="center strong">정밀한 시스템과 촘촘한 관리로<br>아이의 가능성을 끝까지 함께 키웁니다.</p>
+<p class="center">아이가 빠르게 적응하도록<br>학원의 주요 운영 방식을 안내드립니다.</p>
 <h2>차례</h2>
 <nav id="toc"></nav>
 <a class="btn line" href="https://daechihigh.com/" target="_blank" rel="noopener">대치하이학원 홈페이지</a>
@@ -126,8 +139,8 @@ footer a.off{visibility:hidden}
 <div class="stats"><div><b>초3~고3</b><span>대상 학년</span></div><div><b>국영수과사</b><span>올케어</span></div><div><b>3개 관</b><span>본관·프리미엄·목동</span></div></div>
 <figure class="director"><img src="/welcome/preview/img/director.jpg" alt="대치하이학원 대표원장"><figcaption><span>대치하이학원 대표원장</span><b>디쌤</b></figcaption></figure>
 <blockquote>초등부터 고등을 넘어 대입까지,<br>우리 아이 성장의 모든 순간을 함께 합니다.</blockquote>
-<p>입시는 아이에게 가장 진지한 도전입니다. 결코 가볍지 않죠. 하지만, 목표가 뚜렷한 과정 속에 성장의 보람과 성취의 기쁨이 분명 존재합니다.</p>
-<p>저희 대치하이는 지치지 않게, 흔들리지 않게, 학생이 스스로 의미를 찾고 결과로 이어지는 ‘행복한 입시’를 함께 만들어갑니다.</p>
+<p>입시는 아이에게 가장 진지한 도전입니다.<br>목표가 뚜렷하면 성장의 보람이 따릅니다.</p>
+<p>지치지 않고 흔들리지 않게,<br>결과로 이어지는 ‘행복한 입시’를 함께 만듭니다.</p>
 <h2>귀하의 자녀를 책임지겠습니다</h2>
 <div class="teachers"><figure class="t lead"><img loading="lazy" src="/welcome/preview/img/t1.webp" alt="김진우"><figcaption><b>김진우</b><span>부원장</span></figcaption></figure><figure class="t lead"><img loading="lazy" src="/welcome/preview/img/t2.webp" alt="배경호"><figcaption><b>배경호</b><span>수학 팀장</span></figcaption></figure><figure class="t lead"><img loading="lazy" src="/welcome/preview/img/t3.webp" alt="김금단"><figcaption><b>김금단</b><span>영어 팀장</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t4.webp" alt="김우주"><figcaption><b>김우주</b><span>영어</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t5.webp" alt="최현아"><figcaption><b>최현아</b><span>영어</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t6.webp" alt="조윤성"><figcaption><b>조윤성</b><span>수학</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t7.webp" alt="형일우"><figcaption><b>형일우</b><span>수학</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t8.webp" alt="기형은"><figcaption><b>기형은</b><span>국어</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t9.webp" alt="박한미"><figcaption><b>박한미</b><span>국어</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t10.webp" alt="유정아"><figcaption><b>유정아</b><span>과학</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t12.webp" alt="김정민"><figcaption><b>김정민</b><span>사회</span></figcaption></figure><figure class="t"><img loading="lazy" src="/welcome/preview/img/t11.webp" alt="이주연"><figcaption><b>이주연</b><span>소장 · 입시연구소</span></figcaption></figure></div>
 <h2>시설</h2>
@@ -135,12 +148,12 @@ footer a.off{visibility:hidden}
 <h3>본관 (당산 6층)</h3><div class="rail"><img loading="lazy" src="/welcome/preview/img/f0_0.jpg" alt="본관 (당산 6층) 사진 1"><img loading="lazy" src="/welcome/preview/img/f0_1.jpg" alt="본관 (당산 6층) 사진 2"><img loading="lazy" src="/welcome/preview/img/f0_2.jpg" alt="본관 (당산 6층) 사진 3"><img loading="lazy" src="/welcome/preview/img/f0_3.jpg" alt="본관 (당산 6층) 사진 4"><img loading="lazy" src="/welcome/preview/img/f0_4.jpg" alt="본관 (당산 6층) 사진 5"><img loading="lazy" src="/welcome/preview/img/f0_5.jpg" alt="본관 (당산 6층) 사진 6"><img loading="lazy" src="/welcome/preview/img/f0_6.jpg" alt="본관 (당산 6층) 사진 7"><img loading="lazy" src="/welcome/preview/img/f0_7.jpg" alt="본관 (당산 6층) 사진 8"><img loading="lazy" src="/welcome/preview/img/f0_8.jpg" alt="본관 (당산 6층) 사진 9"></div><h3>프리미엄관 (당산 7층)</h3><div class="rail"><img loading="lazy" src="/welcome/preview/img/f1_0.jpg" alt="프리미엄관 (당산 7층) 사진 1"><img loading="lazy" src="/welcome/preview/img/f1_1.jpg" alt="프리미엄관 (당산 7층) 사진 2"><img loading="lazy" src="/welcome/preview/img/f1_2.jpg" alt="프리미엄관 (당산 7층) 사진 3"><img loading="lazy" src="/welcome/preview/img/f1_3.jpg" alt="프리미엄관 (당산 7층) 사진 4"><img loading="lazy" src="/welcome/preview/img/f1_4.jpg" alt="프리미엄관 (당산 7층) 사진 5"><img loading="lazy" src="/welcome/preview/img/f1_5.jpg" alt="프리미엄관 (당산 7층) 사진 6"></div><h3>목동관</h3><div class="rail"><img loading="lazy" src="/welcome/preview/img/f2_0.jpg" alt="목동관 사진 1"><img loading="lazy" src="/welcome/preview/img/f2_1.jpg" alt="목동관 사진 2"><img loading="lazy" src="/welcome/preview/img/f2_2.jpg" alt="목동관 사진 3"><img loading="lazy" src="/welcome/preview/img/f2_3.jpg" alt="목동관 사진 4"><img loading="lazy" src="/welcome/preview/img/f2_4.jpg" alt="목동관 사진 5"><img loading="lazy" src="/welcome/preview/img/f2_5.jpg" alt="목동관 사진 6"></div>
 </div><p class="folio">대치하이 WELCOME BOOK · 2</p></section><section data-t="처음 오면"><div class="opener" style="background-image:url(/welcome/preview/img/op3.jpg)"><span class="no">03</span><p>FIRST STEP</p><h1>처음 오면</h1></div><div class="body">
 <h2>레벨테스트</h2>
-<div class="card"><h3>영어 레벨테스트 (NELT)</h3><p>대치하이는 자체 제작 시험지가 아닌, 능률교육 전국단위 영어 레벨테스트 NELT를 사용합니다. 학원제작 시험지는 난이도 조정이 자유로워, 일부 학원에서는 어렵게 출제해 아이의 상태가 심각하다는 인상을 주고 등록을 유도하는 경우도 있습니다. 이런 공포 마케팅은 저희 철학과 맞지 않습니다. <b>객관적이고 신뢰도 높은 외부 기관의 평가를 통해 아이의 진짜 실력을 바탕으로 수업을 설계</b>합니다.</p><ul><li>개인 응시 시 25,000원, 대치하이에서는 <b>무료</b></li><li>약 30~40분</li></ul></div>
-<div class="card"><h3>수학 레벨테스트</h3><p>대치하이 수학은 <b>1:1 개별 맞춤 진도제</b>로 운영되며, 학생 한 명 한 명에게 가장 효과적인 출발점을 설정하는 것이 핵심입니다. 레벨테스트는 단순 실력 점검이 아닌, 이전 학습 내용의 이해도와 누락 지점을 정밀하게 진단하는 절차입니다.</p><ul><li>비용 <b>무료</b></li><li>약 40분 (20~25문제)</li></ul></div>
+<div class="card"><h3>영어 레벨테스트 (NELT)</h3><p>능률교육의 전국단위 시험 <b>NELT</b>를 사용합니다.</p><p>학원 자체 시험지는 난이도를 마음대로 정할 수 있습니다. 불안을 키워 등록을 권하는 방식은 하지 않습니다.</p><p><b>객관적인 외부 평가로 진짜 실력을 확인해 수업을 설계합니다.</b></p><ul><li>개인 응시 시 25,000원, 대치하이에서는 <b>무료</b></li><li>약 30~40분</li></ul></div>
+<div class="card"><h3>수학 레벨테스트</h3><p><b>1:1 개별 맞춤 진도제</b>의 출발점을 정하는 시험입니다.</p><p>이전 학습의 이해도와 빠진 부분을 정밀하게 진단합니다.</p><ul><li>비용 <b>무료</b></li><li>약 40분 (20~25문제)</li></ul></div>
 <h2>등하원 출결</h2>
-<div class="card"><h3>출석번호 = 학부모님 휴대폰 마지막 4자리</h3><p>등·하원 시 반드시 데스크에 비치된 태블릿에 번호를 입력합니다. 출결 누락 없이 안전하게 관리되도록 등·하원 모두 꼭 체크 부탁드립니다.</p></div>
+<div class="card"><h3>출석번호 = 학부모님 휴대폰 마지막 4자리</h3><p>데스크 태블릿에 번호를 입력합니다.<br><b>등원·하원 모두</b> 꼭 체크해 주세요.</p></div>
 <h2>망고에듀 학부모 앱</h2>
-<p>결제와 출결은 망고에듀를 사용합니다. 앱을 설치해 주시면 출결 알림과 결제가 간편해집니다. <b>(설치 필수)</b></p>
+<p>출결 알림과 결제를 이 앱으로 합니다. <b>(설치 필수)</b></p>
 <a class="btn " href="https://edudoc.co.kr/pa.asp" target="_blank" rel="noopener">안드로이드 (삼성·LG 등) 설치</a><a class="btn " href="https://edudoc.co.kr/pi.asp" target="_blank" rel="noopener">아이폰 설치</a>
 <h2>카카오톡 채널 추가</h2>
 <p>다니시는 관의 채널을 눌러 주세요. ‘핑크색 다이아몬드’ 아이콘입니다.</p>
@@ -149,48 +162,48 @@ footer a.off{visibility:hidden}
 <p class="lead">수업부터 리포트,<br>시험 뒤 리뷰까지.</p>
 <p class="muted">대치하이의 관리는 이렇게 이어집니다.</p>
 <ol class="tl"><li><b>수업</b><span>강의와 클리닉</span></li><li><b>다음 수업</b><span>과제 확인과 피드백</span></li><li><b>2주마다</b><span>수학 진단평가</span></li><li><b>매월 20~27일</b><span>월간 리포트 (전 과목)</span></li><li><b>필요할 때 바로</b><span>점수가 크게 떨어지거나 과제가 밀리면 연락</span></li><li><b>시험 3주 전부터</b><span>주말 내신특별수업</span></li><li><b>시험 직후</b><span>시험지 1:1 리뷰</span></li></ol></div><p class="folio">대치하이 WELCOME BOOK · 4</p></section><section data-t="학원 생활"><div class="opener" style="background-image:url(/welcome/preview/img/f1_4.jpg)"><span class="no">05</span><p>ACADEMY LIFE</p><h1>학원 생활</h1></div><div class="body">
-<div class="card"><h3>결석·지각</h3><p><b>카카오톡 채널로 미리 연락</b> 부탁드립니다. 5분 이상 지각하면 선생님이 지각 알림을 보냅니다.</p></div>
-<div class="card"><h3>삼진아웃제</h3><p>학생의 학습권과 수업 집중도를 보호하기 위해 운영합니다.</p><ul><li>정당한 사유 없는 무단결석 또는 무단조퇴</li><li>과제 미이행 누적</li><li>수업 방해, 불성실한 태도 반복</li><li>경고 후 개선 의지 없는 행위</li></ul><p class='warn'><b>3회 누적되면 등록 유지가 어려울 수 있으며</b>, 학부모님께 사전 공유 후 결정됩니다.</p><p class='warn'>학교폭력 등 타인에게 위협이 되는 행위가 확인되면 즉시 퇴원 조치될 수 있습니다.</p></div>
-<div class="card"><h3>자습실</h3><p>자유롭게 이용할 수 있으며, 관리를 위해 사전에 사용 여부를 말씀해 주세요.</p></div>
-<div class="card"><h3>재등록 규정 (고등부)</h3><p><b>퇴원 후 재등록은 1회에 한하여 허용</b>하며, 두 차례 퇴원 이력이 있으면 재등록이 불가합니다.</p></div>
-<div class="card"><h3>보강</h3><p>계획된 커리큘럼과 그룹 단위로 운영되므로, <b>가족 외식·여행·친구 약속 등 개인 사정 결석은 원칙상 보강 대상이 아닙니다.</b> 당일 결석 통보는 보강이 어렵습니다.</p><p>미리 말씀해 주시면 담당 선생님 재량으로 필요 시 40분~1시간 보강을 지원합니다. 보강은 핵심 개념 정리와 과제 안내 중심입니다.</p></div>
-<div class="card"><h3>교재 점검</h3><p>한 달에 한 번 정도 교재를 걷어 빈칸과 채점하지 않은 곳을 확인합니다.</p></div>
-<div class="card"><h3>리프레쉬 데이</h3><p>주 2회 수업은 월 8회, 주 1회 수업은 월 4회가 원칙입니다. <b>달력상 수업일이 이보다 많은 달은 휴강</b>합니다. 커리큘럼은 변동 없이 진행됩니다.</p><p>중·고등 내신 기간에는 유연하게 적용하며, 일정은 개별 안내합니다.</p></div>
-<div class="card"><h3>방학 특강</h3><p>매 방학 다양한 강좌를 개설합니다. 아이에게 정말 필요한 수업만 골라 개설하므로 방학마다 프로그램이 달라집니다.</p><ul><li>정규 수업 대비 합리적인 특강비</li><li>꼭 필요한 공부만 설계</li><li>기초 보완·선행·영역별 단기 정복</li></ul></div>
+<div class="card"><h3>결석·지각</h3><p><b>카카오톡 채널로 미리 연락</b>해 주세요.</p><p>5분 이상 지각하면 선생님이 알림을 보냅니다.</p></div>
+<div class="card"><h3>삼진아웃제</h3><p>학습권과 수업 집중을 지키는 규정입니다.</p><ul><li>무단결석·무단조퇴</li><li>과제 미이행 누적</li><li>수업 방해·불성실한 태도 반복</li><li>경고 후에도 개선 의지 없음</li></ul><p class='warn'><b>3회 누적 시 등록 유지가 어려울 수 있습니다.</b><br>학부모님께 먼저 알리고 결정합니다.</p><p class='warn'>학교폭력 등 위협 행위는 즉시 퇴원될 수 있습니다.</p></div>
+<div class="card"><h3>자습실</h3><p>자유롭게 이용합니다. 사용 전에 말씀해 주세요.</p></div>
+<div class="card"><h3>재등록 규정 (고등부)</h3><p><b>퇴원 후 재등록은 1회만</b> 가능합니다.<br>2번 퇴원하면 재등록할 수 없습니다.</p></div>
+<div class="card"><h3>보강</h3><p><b>개인 사정 결석(가족 외식·여행·친구 약속 등)은 원칙상 보강하지 않습니다.</b> 당일 통보도 어렵습니다.</p><p>미리 말씀하시면 담당 선생님 판단으로 40분~1시간 보강합니다.<br>핵심 개념과 과제 안내 위주입니다.</p></div>
+<div class="card"><h3>교재 점검</h3><p>월 1회쯤 교재를 걷어 빈칸과 미채점을 확인합니다.</p></div>
+<div class="card"><h3>리프레쉬 데이</h3><p>주 2회 수업은 월 8회, 주 1회 수업은 월 4회가 원칙입니다.</p><p><b>이보다 수업일이 많은 달은 휴강</b>합니다. 커리큘럼은 그대로입니다.</p><p>중·고등 내신 기간은 유연하게 적용하고 따로 안내합니다.</p></div>
+<div class="card"><h3>방학 특강</h3><p>방학마다 아이에게 필요한 강좌를 골라 개설합니다.</p><ul><li>합리적인 특강비</li><li>기초 보완·선행·영역별 단기 정복</li></ul></div>
 </div><p class="folio">대치하이 WELCOME BOOK · 5</p></section><section data-t="수업과 클리닉"><div class="opener" style="background-image:url(/welcome/preview/img/f0_1.jpg)"><span class="no">06</span><p>CLASS & CLINIC</p><h1>수업과 클리닉</h1></div><div class="body">
-<p class="lead">과목별 전문 강사가 <b>‘강의 + 클리닉’</b> 구조로 수업합니다.</p>
-<p>모든 학생은 수업별 과제를 이행해야 하며, 미이행 시 별도 관리합니다. 과제는 대부분 다음 수업 전까지 완료합니다.</p>
+<p class="lead">과목별 전문 강사의<br><b>‘강의 + 클리닉’</b> 수업</p>
+<p>과제는 대부분 다음 수업 전까지 합니다.<br>하지 않으면 따로 관리합니다.</p>
 <div class="scroll"><table><tr><th>과목</th><th>클리닉 대상</th></tr><tr><td>영어</td><td>중등·고등</td></tr><tr><td>수학</td><td>중등·고등</td></tr><tr><td>국어 (청출어람)</td><td>고등</td></tr></table></div>
 <p class="muted">초등부는 클리닉이 없습니다.</p>
-<div class="card"><h3>영어 클리닉 · 정규 수업 전/후 1시간</h3><p>조교 선생님과 함께하는 ‘설계된 학습’입니다. 성취도에 따라 <b>독해·문법·어휘·서술형·듣기 맞춤 수업</b>을 하고, 오답 체크와 피드백을 바로 드립니다. <b>클리닉 콘텐츠는 담당 강사가 직접 만듭니다.</b></p></div>
-<div class="card"><h3>수학 클리닉 · 정규 수업 후 1시간 필수</h3><p>당일 수업을 바로 복습하고 개념을 실전 문제에 적용합니다. 유형 재정리 → 유사문제 적용 훈련으로 ‘잊힘’을 줄입니다.</p></div>
-<div class="card"><h3>국어 클리닉 ‘청출어람’ · 고등</h3><p>부원장과 전담 강사가 직접 지도합니다.</p><ul><li>기초 개념 정립과 독해력 훈련</li><li>내신 시험 기간 2배 학습 운영</li><li>모의고사 대비 특강과 실전 훈련</li><li>학생별 오답 분석과 개별 피드백</li></ul></div>
+<div class="card"><h3>영어 클리닉 · 정규 수업 전/후 1시간</h3><p>조교 선생님과 함께하는 설계된 학습입니다.</p><ul><li><b>독해·문법·어휘·서술형·듣기</b> 맞춤 수업</li><li>오답 체크와 바로 피드백</li><li><b>콘텐츠는 담당 강사가 직접 제작</b></li></ul></div>
+<div class="card"><h3>수학 클리닉 · 정규 수업 후 1시간 필수</h3><p>당일 수업을 바로 복습합니다.</p><p>유형 정리 → 유사문제 훈련으로 ‘잊힘’을 줄입니다.</p></div>
+<div class="card"><h3>국어 클리닉 ‘청출어람’ · 고등</h3><p>부원장과 전담 강사가 지도합니다.</p><ul><li>기초 개념·독해력 훈련</li><li>내신 기간 2배 학습</li><li>모의고사 특강·실전 훈련</li><li>학생별 오답 분석·피드백</li></ul></div>
 <h2>대치하이 클리닉의 차별점</h2>
 <div class="scroll"><table><tr><th></th><th>타학원</th><th>대치하이</th></tr><tr><td>운영방식</td><td>자습 위주의 비계획적 운영</td><td>정규 수업과 연동된 커리큘럼</td></tr><tr><td>학습설계</td><td>일률적 문제풀이</td><td>담임강사+조교 협업 맞춤 콘텐츠</td></tr><tr><td>목표</td><td>단순 숙제 처리</td><td>학습 완성도와 자기주도 역량</td></tr><tr><td>피드백</td><td>없거나 일방적 교정</td><td>강사+조교 실시간 피드백</td></tr></table></div>
 <p class="center strong">진짜 실력은 수업이 끝난 후 시작됩니다.</p>
 </div><p class="folio">대치하이 WELCOME BOOK · 6</p></section><section data-t="피드백과 소통"><div class="opener" style="background-image:url(/welcome/preview/img/f0_2.jpg)"><span class="no">07</span><p>FEEDBACK</p><h1>피드백과 소통</h1></div><div class="body">
 <h2>올포원 케어 시스템</h2>
 <p class="lead">우리 아이 하나를 위한 모두의 노력</p>
-<ul><li>국·영·수·과·사, 초3~고3 대상</li><li>모든 단톡방과 채널은 원장이 직접 감독·관리</li><li>과제용 단톡방 별도 운영 → 과제 미이행·진도 누락 관리</li></ul>
-<div class="card"><h3>월간 리포트 · 매월 20~27일</h3><p>전 과목 <b>월 1회</b>. 성적, 학습 태도, 생활 리듬을 정리해 보내드립니다. 수학은 2주마다 보는 진단평가 점수를 함께 담습니다. 필요하면 개별 상담도 진행합니다.</p><p class='muted'>주말·공휴일과 겹치면 조정합니다.</p></div>
-<div class="card"><h3>첫 수업 웰컴 피드백</h3><p>첫 수업이 끝나면 카카오톡 채널로 오늘 수업 내용과 아이의 강점, 앞으로의 지도 방향을 보내드립니다.</p></div>
-<div class="card"><h3>상시 피드백</h3><p>점수가 크게 떨어지거나 과제가 밀리면 <b>바로 연락드립니다.</b> 학습 약점, 생활 습관, 정서적 케어가 필요한 경우에도 카카오톡 채널로 소통합니다.</p></div>
+<ul><li>국·영·수·과·사, 초3~고3</li><li>모든 단톡방·채널을 원장이 직접 관리</li><li>과제 단톡방 따로 운영</li></ul>
+<div class="card"><h3>월간 리포트 · 매월 20~27일</h3><p>전 과목 <b>월 1회</b> 보내드립니다.</p><ul><li>성적·학습 태도·생활 리듬</li><li>수학은 2주마다 보는 진단평가 점수 포함</li><li>필요하면 개별 상담</li></ul><p class='muted'>주말·공휴일과 겹치면 조정합니다.</p></div>
+<div class="card"><h3>첫 수업 웰컴 피드백</h3><p>첫 수업 뒤 카카오톡 채널로 보내드립니다.<br>수업 내용·아이의 강점·지도 방향</p></div>
+<div class="card"><h3>상시 피드백</h3><p>점수가 크게 떨어지거나 과제가 밀리면 <b>바로 연락드립니다.</b></p><p>학습 약점·생활 습관·마음 관리도 채널로 소통합니다.</p></div>
 <h2>카카오톡 채널</h2>
-<p>과목 선생님은 물론 원장·부원장까지 직접 피드백을 주고받습니다. 여러 과목을 들어도 <b>하나의 채팅창</b>에서 소통합니다.</p>
+<p>과목 선생님, 원장·부원장과 직접 소통합니다.<br>여러 과목도 <b>채팅창 하나</b>면 됩니다.</p>
 <a class="btn kakao" href="https://pf.kakao.com/_CxiSmxj/chat" target="_blank" rel="noopener">본관 카카오톡 채널</a><a class="btn kakao" href="https://pf.kakao.com/_nBxbRX/chat" target="_blank" rel="noopener">프리미엄관 카카오톡 채널</a><a class="btn kakao" href="https://pf.kakao.com/_aJmen/chat" target="_blank" rel="noopener">목동관 카카오톡 채널</a>
-<p class="muted">아이들 과제와 공지는 반별 오픈 채팅방에서 안내하며, 모든 채팅방에 원장이 있습니다.</p>
+<p class="muted">과제·공지는 반별 오픈 채팅방에서 안내합니다. 모든 방에 원장이 있습니다.</p>
 </div><p class="folio">대치하이 WELCOME BOOK · 7</p></section><section data-t="내신 관리"><div class="opener" style="background-image:url(/welcome/preview/img/f0_8.jpg)"><span class="no">08</span><p>SCHOOL EXAM</p><h1>내신 관리</h1></div><div class="body">
 <div class="scroll"><table><tr><th>학년</th><th>내신</th><th>주요 학습 방향</th></tr><tr><td>초3~중1(1학기)</td><td>미적용</td><td>기초 학습 체력, 자기주도 습관</td></tr><tr><td>중1(2학기)~고3</td><td>적용</td><td>학교별 내신 전략 + 입시 연계</td></tr></table></div>
-<div class="card"><h3>중등부 · 시험 4~5주 전부터 전환</h3><ul><li>교과서·부교재 진도 (2주)</li><li>학교 기출과 실전 내신 모의고사 → 약점 보완 → 반복</li><li>모의고사와 학교 기출로 점수 예측</li></ul></div>
-<div class="card"><h3>중등부 비내신 기간 (Build-up)</h3><ul><li>영어: 수능사고력·어휘력·독해력</li><li>국어: 독서·서술형·문해력 중심</li><li>수학: 상위권 선행 / 중하위권 부족 단원 보완</li></ul></div>
-<div class="card"><h3>고등부 · 학기 중 내신 몰입</h3><ul><li>지문분석, 서술형, 수행평가 등 학교별 맞춤 대비</li><li>방학: 수능 집중 (EBS, 수능·모의고사 기출)</li><li>수학 비내신 기간: 선행 또는 현행 보완</li></ul></div>
-<div class="card"><h3>주말 내신특별수업</h3><p>시험 3주 전부터 주말 추가 수업을 진행합니다. 영어와 국어는 반별로 2시간, 수학은 학생별 진도에 맞춰 진행합니다.</p><p class='warn'>결석한 특별수업의 보강은 없습니다.</p></div>
-<div class="card"><h3>내신모의고사와 시험 후 리뷰</h3><p>시험 1~2주 전에는 다른 학교 기출문제로 실전 연습을 합니다. 시험 직후에는 학생과 시험지를 1:1로 살펴보고, 시험지 분석지와 리뷰를 함께 보내드립니다.</p></div>
+<div class="card"><h3>중등부 · 시험 4~5주 전부터 전환</h3><ul><li>교과서·부교재 진도 (2주)</li><li>기출·내신 모의고사 → 약점 보완 반복</li><li>모의고사·기출로 점수 예측</li></ul></div>
+<div class="card"><h3>중등부 비내신 기간 (Build-up)</h3><ul><li>영어: 수능사고력·어휘력·독해력</li><li>국어: 독서·서술형·문해력 중심</li><li>수학: 상위권 선행, 중하위권 단원 보완</li></ul></div>
+<div class="card"><h3>고등부 · 학기 중 내신 몰입</h3><ul><li>학교별 지문분석·서술형·수행평가</li><li>방학: 수능 집중 (EBS·기출)</li><li>수학 비내신: 선행 또는 현행 보완</li></ul></div>
+<div class="card"><h3>주말 내신특별수업</h3><p><b>시험 3주 전부터</b> 주말에 추가 수업을 합니다.</p><ul><li>영어·국어: 반별 2시간</li><li>수학: 학생별 진도</li></ul><p class='warn'>결석한 특별수업의 보강은 없습니다.</p></div>
+<div class="card"><h3>내신모의고사와 시험 후 리뷰</h3><p>시험 1~2주 전, 다른 학교 기출로 실전 연습을 합니다.</p><p>시험 직후 시험지를 1:1로 살펴보고, 분석지와 리뷰를 보내드립니다.</p></div>
 <h2>학기별 학습 방향</h2>
 <div class="scroll"><table><tr><th>시기</th><th>학습 목표</th><th>운영 방향</th></tr><tr><td>내신</td><td>학교 시험 결과</td><td>학교별 전략, 서술형·수행</td></tr><tr><td>비내신</td><td>고등·입시 기반</td><td>선행, 사고력</td></tr><tr><td>방학</td><td>실전 수능 전략</td><td>단기집중, 약점 보완 특강</td></tr></table></div>
 <h2>진학 시스템 <small>by 대치하이입시연구소</small></h2>
-<div class="card"><h3>입시 동행 컨설팅</h3><p>정기적인 1:1 맞춤 컨설팅으로 학업 역량과 성향을 분석하고, 진로와 목표에 맞춘 진학 로드맵을 제시합니다.</p></div>
-<div class="card"><h3>입시설명회 · 학부모 간담회</h3><p>입시 트렌드, 전형별 분석, 학습 전략을 정기적으로 제공합니다.</p></div>
+<div class="card"><h3>입시 동행 컨설팅</h3><p>정기 1:1 컨설팅으로 역량과 성향을 분석하고, 목표에 맞는 진학 로드맵을 제시합니다.</p></div>
+<div class="card"><h3>입시설명회 · 학부모 간담회</h3><p>입시 흐름·전형 분석·학습 전략을 정기적으로 나눕니다.</p></div>
 </div><p class="folio">대치하이 WELCOME BOOK · 8</p></section><section data-t="수강료와 환불"><div class="opener" style="background-image:url(/welcome/preview/img/op9.jpg)"><span class="no">09</span><p>TUITION</p><h1>수강료와 환불</h1></div><div class="body">
 <div class="card pay"><h3>납부 기간</h3><p class="big">매월 24일 ~ 말일</p><p>수강료는 선불입니다.</p></div>
 <h2>수강료 반환 기준 <small>(제18조 제3항 관련)</small></h2>
